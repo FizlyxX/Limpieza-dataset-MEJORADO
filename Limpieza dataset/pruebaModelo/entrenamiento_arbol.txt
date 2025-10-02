@@ -1,0 +1,54 @@
+ INICIANDO ENTRENAMIENTO Y EVALUACIÓN DEL ÁRBOL DE DECISIÓN
+======================================================================
+
+PASO 1: CARGANDO CONJUNTOS DE DATOS
+--------------------------------------------------
+Conjuntos de datos cargados exitosamente.
+  - Dimensiones X_train: (17604, 56)
+  - Dimensiones y_train: (17604,)
+  - Dimensiones X_test: (5869, 56)
+  - Dimensiones y_test: (5869,)
+
+PASO 1.5: CODIFICANDO VARIABLES CATEGÓRICAS RESTANTES
+--------------------------------------------------
+  Columnas categóricas a codificar: ['periodo', 'sede', 'nivel', 'modalidad_nombre', 'centro', 'p1', 'facultad', 'carrera']
+  Aplicando One-Hot Encoding a: ['periodo', 'sede', 'nivel', 'modalidad_nombre', 'centro', 'p1', 'facultad', 'carrera']
+  Codificación completada. Nuevas dimensiones:
+    - X_train (codificado): (17604, 170)
+    - X_test (codificado): (5869, 170)
+  Columnas después de codificación (primeras 5): ['año', 'Id', 'sexo', 'turno', 'p2']...
+
+PASO 2: ENTRENANDO EL MODELO DE ÁRBOL DE DECISIÓN
+--------------------------------------------------
+  - Parámetros iniciales del modelo: {'ccp_alpha': 0.0, 'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'max_features': None, 'max_leaf_nodes': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'random_state': 42, 'splitter': 'best'}
+Modelo de Árbol de Decisión entrenado exitosamente.
+
+PASO 3: REALIZANDO PREDICCIONES EN EL CONJUNTO DE PRUEBA
+--------------------------------------------------
+Predicciones realizadas exitosamente.
+  - Primeras 5 predicciones: ['Media' 'Media' 'Alta' 'Media' 'Media']
+  - Primeras 5 etiquetas reales: ['Media', 'Media', 'Alta', 'Media', 'Media']
+
+PASO 4: EVALUACIÓN DEL MODELO DE ÁRBOL DE DECISIÓN
+--------------------------------------------------
+  - Precisión (Accuracy): 0.8695
+  - Precisión (Precision, Weighted): 0.8703
+  - Exhaustividad (Recall, Weighted): 0.8695
+  - Puntuación F1 (F1-Score, Weighted): 0.8697
+
+  Reporte de Clasificación:
+              precision    recall  f1-score   support
+
+        Alta       0.94      0.90      0.92      1935
+        Baja       0.86      0.90      0.88      1937
+       Media       0.81      0.81      0.81      1997
+
+    accuracy                           0.87      5869
+   macro avg       0.87      0.87      0.87      5869
+weighted avg       0.87      0.87      0.87      5869
+
+
+  Matriz de Confusión:
+[[1743    6  186]
+ [   5 1745  187]
+ [ 113  269 1615]]

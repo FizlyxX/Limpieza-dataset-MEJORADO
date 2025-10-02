@@ -1,0 +1,36 @@
+{
+  "total_estudiantes": 23473,
+  "variables_predictoras": 56,
+  "entrenamiento_size": 17604,
+  "prueba_size": 5869,
+  "porcentaje_entrenamiento": 74.99680483960294,
+  "porcentaje_prueba": 25.003195160397052,
+  "distribucion_original": {
+    "Alta": 7741,
+    "Baja": 7746,
+    "Media": 7986
+  },
+  "distribucion_entrenamiento": {
+    "Alta": 5806,
+    "Baja": 5809,
+    "Media": 5989
+  },
+  "distribucion_prueba": {
+    "Alta": 1935,
+    "Baja": 1937,
+    "Media": 1997
+  },
+  "variables_excluidas": [
+    "nivel_satisfaccion",
+    "nivel_satisfaccion_num",
+    "satisfaccion_general",
+    "satisfaccion_ponderada",
+    "peso_total",
+    "indice_servicios_academicos",
+    "indice_servicios_estudiantiles",
+    "indice_infraestructura",
+    "indice_investigacion",
+    "indice_extension"
+  ],
+  "random_state": 42
+}

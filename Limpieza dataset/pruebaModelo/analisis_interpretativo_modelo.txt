@@ -1,0 +1,52 @@
+INICIANDO ANÁLISIS INTERPRETATIVO DEL MODELO PREDICTIVO
+======================================================================
+
+Paso 1: Cargando el modelo desde 'Limpieza dataset/pruebaModelo/modelo_arbol_satisfaccion.pkl'
+--------------------------------------------------
+Modelo cargado exitosamente.
+
+Paso 2: Cargando el dataset completo desde 'Limpieza dataset/dataset_con_variable_objetivo.csv'
+--------------------------------------------------
+Dataset completo cargado exitosamente: (23473, 66)
+
+Paso 3: Preparando el dataset completo para la predicción del modelo.
+--------------------------------------------------
+Dataset listo para predicción: (23473, 170)
+
+Paso 4: Generando predicciones de satisfacción para todo el dataset.
+--------------------------------------------------
+Predicciones de satisfacción generadas exitosamente.
+  nivel_satisfaccion nivel_satisfaccion_predicho
+0               Alta                        Alta
+1               Alta                        Alta
+2               Baja                        Baja
+3               Baja                       Media
+4               Baja                       Media
+
+Paso 5: Realizando análisis interpretativos.
+--------------------------------------------------
+
+--- A. Nivel de Satisfacción Predicha por Modalidad ---
+nivel_satisfaccion_predicho  Alta  Baja  Media
+modalidad_nombre
+Mixto                        31.6  36.1   32.3
+Presencial                   27.3  35.0   37.7
+Virtual                      31.2  58.1   10.7
+  Gráfico 'satisfaccion_por_modalidad.png' generado.
+
+--- B. Nivel de Satisfacción Predicha por Género ---
+nivel_satisfaccion_predicho  Alta  Baja  Media
+sexo_nombre
+Femenino                     25.9  35.8   38.3
+Masculino                    29.5  38.0   32.5
+  Gráfico 'satisfaccion_por_genero.png' generado.
+
+--- C. Promedio de Satisfacción por Área ---
+indice_servicios_academicos       3.27
+indice_servicios_estudiantiles    3.27
+indice_infraestructura            2.87
+indice_investigacion              0.39
+indice_extension                  0.37
+dtype: float64
+  Gráfico 'satisfaccion_promedio_por_area.png' generado.
+

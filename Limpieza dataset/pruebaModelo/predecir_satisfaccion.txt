@@ -1,0 +1,31 @@
+🚀 INICIANDO PREDICCIONES CON MODELO CARGADO
+======================================================================
+
+📁 Paso 1: Cargando el modelo desde 'Limpieza dataset/pruebaModelo/modelo_arbol_satisfaccion.pkl'
+--------------------------------------------------
+✅ Modelo cargado exitosamente.
+
+⚙️ Paso 2: Obteniendo la estructura de columnas esperadas directamente del modelo.
+--------------------------------------------------
+  Total de columnas esperadas por el modelo: 170
+  Ejemplo de columnas esperadas: ['año', 'Id', 'sexo', 'turno', 'p2'] ... ['carrera_TÉCNICO 06', 'carrera_TÉCNICO 07', 'carrera_TÉCNICO 08', 'carrera_TÉCNICO 09', 'carrera_TÉCNICO 11']
+
+📊 Paso 3: Preparando datos de ejemplo para la predicción
+--------------------------------------------------
+c:\Users\panko\Downloads\Limpieza dataset MEJORADO xD\Limpieza dataset\pruebaModelo\predecir_satisfaccion.py:139: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df_new_student_raw = pd.concat([df_new_student_raw, pd.DataFrame([new_student_raw_data_dict])], ignore_index=True)
+
+  Preprocesando datos del estudiante manual...
+  ✅ Datos preprocesados para predicción.
+  Dimensiones de los datos preprocesados: (1, 170)
+  Primeras 5 columnas preprocesadas: [2024.0, 100000.0, 1.0, 0.0, 3.0]
+  Últimas 5 columnas preprocesadas: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+🔮 Paso 4: Realizando predicción para el estudiante manual
+--------------------------------------------------
+✅ Predicción de nivel de satisfacción para el estudiante manual: Baja
+
+🎉 Predicción completada.
+
+--- FIN DEL PROCESO DE PREDICCIÓN ---
+======================================================================
